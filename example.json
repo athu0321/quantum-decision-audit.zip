@@ -1,0 +1,1 @@
+{"budget":9,"items":[{"id":"store-A","cost":5,"value":10},{"id":"store-B","cost":4,"value":8},{"id":"store-C","cost":6,"value":12},{"id":"store-D","cost":3,"value":5}],"conflicts":[[0,2]]}
